@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Gestión de Empleados</title>
+    </head>
+    <body>
+        <h1>Registro de Empleados</h1>
+        <form action="EmpleadoServlet" method="post">
+            <label>Código:</label><input type="text" name="codigo" required><br>
+            <label>Nombre:</label><input type="text" name="nombre" required><br>
+            <label>Fecha Nacimiento:</label><input type="date" name="fecha" required><br><br>
+            <input type="submit" name="accion" value="Registrar">
+            <input type="submit" name="accion" value="Eliminar">
+        </form>
+    </body>
+</html>
